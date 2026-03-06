@@ -1,0 +1,151 @@
+EmployeeID,Age,Department,JobRole,MonthlyIncome,YearAtCompany,JobSatisfaction,PerformanceRating,Attrition
+E001,22,Sales,Excicutive,30000,0,4,3,No
+E002,30,HR,HR Manager,50000,4,3,2,No
+E003,35,IT,Developer,35000,6,1,1,Yes
+E004,40,Finace,Accountant,45000,8,2,2,Yes
+E005,45,Marketing,Marketing Excecutive,40000,10,3,4,No
+E006,31,HR,Recruiter,45000,5,3,4,No
+E007,55,IT,Team Lead,70000,15,4,5,No
+E008,47,Sales,Sales Manager,60000,11,4,5,No
+E009,25,IT,System Analyst,45000,2,3,4,No
+E010,41,HR,Recruiter,45000,5,2,2,Yes
+E011,22,IT,IT Support,25000,0,1,1,Yes
+E012,23,Sales,Sales Manager,45000,1,4,5,No
+E013,25,Finace,Finance Analyst,40000,3,3,3,No
+E014,27,IT,HR Executive,32000,4,2,1,Yes
+E015,24,Finace,Accountant,32000,5,3,3,No
+E016,26,IT,Team Lead,55000,4,4,5,No
+E017,36,HR,HR Executive,38000,6,3,3,No
+E018,34,Finace,Finance Manager,60000,4,4,4,No
+E019,28,IT,IT Support,55000,4,4,4,No
+E020,29,Sales,Sales Associate,35000,5,3,3,No
+E021,31,HR,HR Executive,38000,6,3,3,No
+E022,52,IT,IT Support,40000,15,1,3,Yes
+E023,22,Marketing,Digital Marketing Specialist,35000,1,4,3,No
+E024,34,Sales,Excicutive,40000,5,2,2,Yes
+E025,51,HR,HR Executive,38000,15,1,3,Yes
+E026,38,Finace,Finance Analyst,58000,7,3,3,No
+E027,23,Sales,Excicutive,35000,1,4,4,No
+E028,40,Marketing,Marketing Manager,70000,5,4,4,No
+E029,50,Sales,Sales Manager,60000,8,4,5,No
+E030,24,IT,Developer,45000,1,3,3,No
+E031,35,HR,HR Executive,38000,3,2,2,Yes
+E032,49,IT,System Analyst,60000,3,3,3,No
+E033,37,Marketing,Digital Marketing Specialist,40000,2,3,4,No
+E034,25,HR,Recruiter,44000,2,3,3,No
+E035,38,Sales,Sales Associate,30000,6,2,2,Yes
+E036,48,IT,System Analyst,60000,6,3,3,No
+E037,37,Marketing,Marketing Manager,65000,4,4,4,No
+E038,32,HR,HR Executive,45000,4,3,3,No
+E039,38,Finace,Finance Manager,80000,5,4,5,No
+E040,24,Sales,Excicutive,33000,2,4,3,No
+E041,47,HR,HR Manager,65000,4,4,3,No
+E042,39,IT,Developer,55000,6,4,4,No
+E043,29,Marketing,Marketing Manager,55000,2,4,4,No
+E044,40,Sales,Sales Manager,59000,6,3,3,No
+E045,46,Finace,Finance Manager,79000,7,4,3,No
+E046,27,HR,HR Executive,34000,2,3,3,No
+E047,40,IT,Developer,45000,6,3,3,No
+E048,35,HR,Recruiter,38000,5,4,3,No
+E049,26,IT,Team Lead,68000,2,4,5,No
+E050,32,Sales,Excicutive,40000,3,3,3,No
+E051,33,IT,IT Support,52000,4,3,3,No
+E052,24,Marketing,Digital Marketing Specialist,49000,2,3,3,No
+E053,34,HR,Recruiter,39000,3,4,4,No
+E054,27,Sales,Excicutive,38000,3,3,3,No
+E055,35,Marketing,Marketing Excecutive,38000,5,3,3,No
+E056,45,HR,HR Executive,37000,7,2,2,Yes
+E057,40,IT,Team Lead,70000,7,4,4,No
+E058,23,Sales,Excicutive,38000,1,4,3,No
+E059,32,IT,Recruiter,41000,3,4,4,No
+E060,31,HR,HR Manager,63000,4,4,4,No
+E061,27,IT,System Analyst,60000,3,3,3,No
+E062,31,Finace,Finance Analyst,48000,5,4,3,No
+E063,40,Sales,Sales Associate,33000,5,3,3,No
+E064,28,IT,IT Support,39000,2,3,3,No
+E065,44,IT,IT Support,40000,4,4,3,No
+E066,25,HR,HR Executive,37000,3,4,5,No
+E067,43,Sales,Sales Manager,59000,6,3,3,Yes
+E068,26,IT,Developer,52000,3,3,3,No
+E069,32,IT,Developer,53000,5,3,3,Yes
+E070,27,IT,Team Lead,68000,3,4,4,No
+E071,31,IT,Team Lead,69000,4,3,3,No
+E072,24,IT,System Analyst,55000,2,3,3,No
+E073,44,Finace,Finance Manager,75000,6,2,3,Yes
+E074,22,Marketing,Digital Marketing Specialist,44000,2,3,3,No
+E075,39,Sales,Sales Associate,35000,4,3,4,No
+E076,23,IT,Team Lead,70000,1,3,3,No
+E077,43,IT,System Analyst,60000,7,3,3,Yes
+E078,28,Sales,Excicutive,40000,3,3,3,No
+E079,40,IT,IT Support,40000,6,3,3,No
+E080,25,Marketing,Marketing Manager,68000,2,3,3,No
+E081,31,Sales,Excicutive,40000,6,3,3,No
+E082,24,Marketing,Digital Marketing Specialist,35000,2,3,3,No
+E083,34,IT,IT Support,40000,5,2,2,Yes
+E084,26,Sales,Excicutive,35000,4,4,4,No
+E085,32,Marketing,Marketing Manager,68000,4,4,3,No
+E086,42,IT,Team Lead,65000,5,4,4,No
+E087,23,Marketing,Marketing Excecutive,28000,1,4,3,No
+E088,38,IT,Developer,40000,6,4,3,No
+E089,36,Marketing,Marketing Excecutive,38000,6,4,3,No
+E090,24,Sales,Excicutive,32000,1,2,2,Yes
+E091,39,Finace,Accountant,48000,3,3,3,No
+E092,38,Finace,Accountant,49000,3,3,3,No
+E093,38,IT,System Analyst,45000,3,3,3,No
+E094,41,IT,System Analyst,45000,4,3,3,No
+E095,33,Sales,Excicutive,30000,3,3,3,No
+E096,37,Marketing,Marketing Manager,35000,4,3,3,No
+E097,35,IT,System Analyst,45000,3,3,3,No
+E098,55,IT,System Analyst,70000,14,2,3,Yes
+E099,28,Sales,Excicutive,30000,3,4,4,No
+E100,36,Marketing,Marketing Excecutive,40000,5,4,4,No
+E101,53,IT,Team Lead,45000,15,4,4,No
+E102,39,Marketing,Digital Marketing Specialist,50000,6,2,2,Yes
+E103,37,IT,IT Support,25000,6,3,3,No
+E104,54,Sales,Excicutive,40000,12,3,3,No
+E105,29,IT,Team Lead,55000,4,3,3,No
+E106,37,IT,IT Support,25000,4,3,3,No
+E107,52,IT,IT Support,70000,13,2,2,Yes
+E108,39,Sales,Excicutive,32000,5,3,3,No
+E109,24,IT,IT Support,25000,2,4,3,No
+E110,37,IT,System Analyst,48000,5,4,3,No
+E111,38,Sales,Excicutive,35000,6,4,3,No
+E112,51,IT,System Analyst,50000,8,2,2,Yes
+E113,40,Finace,Accountant,45000,8,4,4,No
+E114,31,IT,Developer,35000,5,4,3,No
+E115,50,HR,HR Executive,45000,9,4,4,No
+E116,32,Finace,Accountant,34000,4,4,3,No
+E117,25,Sales,Excicutive,35000,3,4,3,No
+E118,31,Finace,Accountant,40000,3,4,3,No
+E119,49,HR,Recruiter,44000,4,2,2,No
+E120,34,IT,Developer,35000,3,3,3,No
+E121,48,Sales,Excicutive,40000,5,3,3,No
+E122,27,Finace,Accountant,32000,2,3,3,No
+E123,47,HR,Recruiter,45000,4,3,3,No
+E124,36,Marketing,Digital Marketing Specialist,50000,5,3,3,Yes
+E125,35,Sales,Excicutive,35000,6,3,3,Yes
+E126,33,Marketing,Marketing Excecutive,40000,5,4,4,No
+E127,24,Sales,Excicutive,30000,1,4,4,No
+E128,46,Finace,Accountant,50000,6,4,4,No
+E129,38,Marketing,Marketing Excecutive,38000,4,4,4,No
+E130,45,HR,Recruiter,38000,7,2,2,Yes
+E131,37,Finace,Accountant,45000,5,4,3,No
+E132,27,HR,HR Manager,50000,3,4,3,No
+E133,38,Sales,Excicutive,38000,3,4,3,No
+E134,44,Finace,Accountant,50000,4,4,3,No
+E135,37,HR,HR Manager,60000,5,4,3,No
+E136,43,Finace,Accountant,45000,6,4,3,No
+E137,28,Sales,Excicutive,40000,3,4,4,No
+E138,35,Marketing,Digital Marketing Specialist,50000,5,4,4,No
+E139,26,HR,Recruiter,30000,4,3,3,No
+E140,42,Finace,Accountant,50000,5,4,4,No
+E141,38,Sales,Sales Manager,40000,4,3,4,No
+E142,24,HR,HR Executive,30000,2,3,3,No
+E143,33,Marketing,Marketing Manager,68000,4,4,4,No
+E144,41,Sales,Excicutive,40000,7,3,3,No
+E145,22,Finace,Accountant,30000,1,4,3,No
+E146,34,HR,HR Manager,55000,3,3,3,No
+E147,25,Sales,Sales Associate,33000,1,3,3,No
+E148,38,Marketing,Digital Marketing Specialist,50000,3,4,5,No
+E149,23,Sales,Excicutive,32000,1,3,3,No
+E150,32,HR,HR Executive,28000,5,1,1,Yes
